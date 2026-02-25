@@ -1,0 +1,16 @@
+python-multipart
+prophet
+pandas
+numpy
+scikit-learn
+sqlalchemy
+bcrypt
+pymysql
+pydantic>=2.0
+PyJWT
+langchain
+langchain-google-genai
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic[email]
