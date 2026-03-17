@@ -248,7 +248,7 @@ export default function Sidebar() {
     <>
       {/* Desktop Sidebar */}
       <aside
-        className={`hidden lg:flex flex-col transition-all duration-300 shrink-0 ${sidebarOpen ? 'w-64' : 'w-[72px]'}`}
+        className={`hidden lg:flex flex-col transition-all duration-300 shrink-0 ${sidebarOpen ? 'w-64' : 'w-18'}`}
         style={{ background: '#381932', minHeight: '100vh' }}
       >
         <SidebarContent />
